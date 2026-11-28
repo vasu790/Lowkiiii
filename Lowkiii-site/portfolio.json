@@ -1,0 +1,22 @@
+[
+  {
+    "src": "assets/portfolio/01-spotify.jpg",
+    "caption": "Spotify"
+  },
+  {
+    "src": "assets/portfolio/02-fl-studio.jpg",
+    "caption": "Fl Studio"
+  },
+  {
+    "src": "assets/portfolio/03-on-repeat.jpg",
+    "caption": "On Repeat"
+  },
+  {
+    "src": "assets/portfolio/04-on-repeat-ii.jpg",
+    "caption": "On Repeat Ii"
+  },
+  {
+    "src": "assets/portfolio/05-city-lights.jpg",
+    "caption": "City Lights"
+  }
+]
